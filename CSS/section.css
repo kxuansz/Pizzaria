@@ -1,0 +1,37 @@
+section{
+ margin-top: 100px
+}
+
+.catalog{
+    margin-left: 50px;
+}
+
+.right{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: left;
+}
+
+.itens-catalog h1{
+    display: flex;
+    align-items: start;
+    margin-bottom: 10px;
+    color: red;
+    font-size: 80px;
+}
+
+.description{
+    width: 100%;
+    text-align: justify;
+}
+
+.description p{
+    font-size: 18px;
+}
+
+.image-product img{
+    border-radius: 20px;
+    width: 350px;
+    height: 200px;
+    margin-right: 50px;
+}
