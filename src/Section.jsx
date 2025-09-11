@@ -1,6 +1,4 @@
-import Pizza from './assets/Pizza_calabresa.jpg'
-
-function Section() {
+function Section({title, description, image}) {
     return(
         <>
         <section>
@@ -8,15 +6,15 @@ function Section() {
                 <div className="right">
                     <div className="itens-catalog">
                         <div className="title">
-                            <h1>Calabresa Verità</h1>
+                            <h1>{title}</h1>
                         </div>
 
                         <div className="description">
-                            <p>Pizza de massa fina, calabresa curada, molho italiano e queijo derretido. Sabor autêntico, direto da tradição italiana.</p>
+                            <p>{description}</p>
                         </div>
                     </div>
                     <div className="image-product">
-                        <img src={Pizza}
+                        <img src={image}
                             alt="Pizza de calabresa"/>
                     </div>
                 </div>
